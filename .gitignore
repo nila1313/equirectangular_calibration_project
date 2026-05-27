@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Large/local media inputs and generated frame dumps.
+videos/
+frames/
+
+# Generated outputs: keep compact CSV summaries, ignore images and binary arrays.
+outputs/**
+!outputs/
+!outputs/**/
+!outputs/**/*.csv
