@@ -1,0 +1,13 @@
+frame,selected_source,selected_corners,direct_corners,helper_corners,saved_npz
+frame_00000.jpg,helper_mapped_back,11,8,11,outputs/best_corner_dataset/points/frame_00000_best_corners.npz
+frame_00003.jpg,helper_mapped_back,12,9,12,outputs/best_corner_dataset/points/frame_00003_best_corners.npz
+frame_00038.jpg,helper_mapped_back,6,4,6,outputs/best_corner_dataset/points/frame_00038_best_corners.npz
+frame_00045.jpg,helper_mapped_back,6,3,6,outputs/best_corner_dataset/points/frame_00045_best_corners.npz
+frame_00049.jpg,helper_mapped_back,14,9,14,outputs/best_corner_dataset/points/frame_00049_best_corners.npz
+frame_00055.jpg,helper_mapped_back,7,4,7,outputs/best_corner_dataset/points/frame_00055_best_corners.npz
+frame_00056.jpg,helper_mapped_back,6,2,6,outputs/best_corner_dataset/points/frame_00056_best_corners.npz
+frame_00058.jpg,helper_mapped_back,12,8,12,outputs/best_corner_dataset/points/frame_00058_best_corners.npz
+frame_00102.jpg,helper_mapped_back,7,6,7,outputs/best_corner_dataset/points/frame_00102_best_corners.npz
+frame_00153.jpg,helper_mapped_back,9,7,9,outputs/best_corner_dataset/points/frame_00153_best_corners.npz
+frame_00154.jpg,helper_mapped_back,10,7,10,outputs/best_corner_dataset/points/frame_00154_best_corners.npz
+frame_00177.jpg,helper_mapped_back,9,6,9,outputs/best_corner_dataset/points/frame_00177_best_corners.npz

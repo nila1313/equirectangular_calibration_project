@@ -1,0 +1,2 @@
+frame,selected_source,selected_corners,direct_corners,helper_corners,saved_npz
+frame_00044.jpg,helper_mapped_back,6,3,6,outputs/best_corner_dataset/points/frame_00044_best_corners.npz
